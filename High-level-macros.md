@@ -56,6 +56,13 @@ A specialised analog of `runtime_assert`, which *always* triggers.
 
 It takes one argument, a [string] that will be displayed if the **following** instruction/data is ever (about to be) executed.
 
+```asm
+	jr z, .zero
+	jr nz, .nonzero
+	unreachable "How did we get here?"
+	ret
+```
+
 ## `dbg_log`
 
 This acts similarly to `runtime_assert`, but prints its [string] to the emulator's console without pausing emulation.
@@ -66,6 +73,15 @@ It takes up to 2 arguments:
 
 - A [string], which will be printed right before the **following** instruction is executed.
 - \[Optional\] An [expression] which, if it evaluates to 0 when the instruction is executed, prevents the log from being emitted.
+
+```asm
+.loop
+	dbg_log "Looping wih b == \{b\}"
+	call .loopBody
+	dec b
+	dbg_log "We will loop again", @b > 0
+	jr nz, .loop
+```
 
 [string]: Strings
 [expression]: Expressions

@@ -31,12 +31,12 @@ Refer to [this section of the spec][operators] for further information.
 One particularly noteworthy operator is the memory access, written `[<address>]` like with RGBASM instructions.
 There are however several interesting details:
 
-- **Access size**: the closing brace can be prefixed with one or two characters to access two or four bytes of memory respectively; use `!` for little-endian, or `?` for big-endian.
+- **Access size**: the closing bracket can be suffixed with one or two characters to access two or four bytes of memory respectively; use `!` for little-endian, or `?` for big-endian.
   So, for example, `[@hl!]` is equivalent to `[@hl] | [@hl + 1] << 8`.
 - **Accessibility override**: By default, the memory access is performed as if by the CPU; this includes VRAM being locked out by the PPU, for example.
   If you want to get the value that's *actually* there regardless, add a `^` before the `]` (and after the access size symbol, if there is one).
 - **Bank**: By default, the active bank at `<address>` will be read, unless `<address>` begins with a symbol (then that symbol's bank is read).
-  You can specify a bank explicitly by writing `[<bank>:<address>]`, or discard a symbols's bank information by writing `[:<address]` (e.g. `[:SomeData + 69]`).
+  You can specify a bank explicitly by writing `[<bank>:<address>]`, or discard a symbols's bank information by writing `[:<address>]` (e.g. `[:SomeData + 69]`).
 
 [expressions]: https://github.com/aaaaaa123456789/gb-debugfiles/blob/master/debugfile.md#53-expressions
 [variables]: https://github.com/aaaaaa123456789/gb-debugfiles/blob/master/debugfile.md#variables

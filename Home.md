@@ -10,6 +10,6 @@ Please browse the sidebar for a list of interesting pages.
 - [gb-vwf]
 - Feel free to add your own to this list!
 
-[gb-starter-kit]: https://github.com/ISSOtm/gb-starter-kit
-[fortISSimO]: https://github.com/ISSOtm/fortISSimO
-[gb-vwf]: https://github.com/ISSOtm/gb-vwf
+[gb-starter-kit]: https://codeberg.org/ISSOtm/gb-starter-kit
+[fortISSimO]: https://codeberg.org/ISSOtm/fortISSimO
+[gb-vwf]: https://codeberg.org/ISSOtm/gb-vwf

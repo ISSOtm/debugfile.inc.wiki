@@ -67,7 +67,7 @@ It takes one argument, a [string] that will be displayed if the **following** in
 
 This acts similarly to `runtime_assert`, but prints its [string] to the emulator's console without pausing emulation.
 
-For example, [fortISSimO] uses it to (optionally) [print the rows being read](https://github.com/ISSOtm/fortISSimO/blob/744e2fd3f88083a45c4e9afca37c23c696cf1dbc/fortISSimO.asm#L376).
+For example, [fortISSimO] uses it to (optionally) [print the rows being read](https://codeberg.org/ISSOtm/fortISSimO/blob/744e2fd3f88083a45c4e9afca37c23c696cf1dbc/fortISSimO.asm#L376).
 
 It takes up to 2 arguments:
 
@@ -85,4 +85,4 @@ It takes up to 2 arguments:
 
 [string]: Strings
 [expression]: Expressions
-[fortISSimO]: https://github.com/ISSOtm/fortISSimO
+[fortISSimO]: https://codeberg.org/ISSOtm/fortISSimO

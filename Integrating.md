@@ -10,4 +10,4 @@ It is up to your build system to separately assemble each input file, and captur
 >
 > The latter strategy is what's used in [gb-starter-kit].
 
-[gb-starter-kit]: https://github.com/ISSOtm/gb-starter-kit
+[gb-starter-kit]: https://codeberg.org/ISSOtm/gb-starter-kit
